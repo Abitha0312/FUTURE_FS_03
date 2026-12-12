@@ -1,0 +1,597 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Brews & Beyond – coffee, cold brews, refreshing drinks and delicious bites in Chennai.">
+    <title>Brews & Beyond | Coffee, Conversations & More</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="announcement">
+        GOOD COFFEE · GOOD MOOD · GOOD COMPANY
+    </div>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">Brews <span>&</span> Beyond<span class="logo-dot">.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#visit">Visit Us</a></li>
+                <li><a href="#reservation" class="nav-cta">Book a Table</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <p class="eyebrow">A LITTLE ESCAPE IN EVERY CUP</p>
+                <h1>Find Your Happy<br>Place <em>Between Sips.</em></h1>
+                <p class="hero-description">
+                    Beautiful brews, comforting bites and conversations
+                    that make you forget to check the time.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+                    <a href="#reservation" class="btn btn-outline">Reserve a Table</a>
+                </div>
+            </div>
+            <div class="hero-note">BREWED WITH LOVE · SERVED WITH WARMTH</div>
+        </section>
+
+        <!-- FIRST ORDER OFFER -->
+        <section class="offer-section">
+            <div class="container offer-content">
+                <div>
+                    <p class="eyebrow">A LITTLE WELCOME GIFT</p>
+                    <h2>Make your first visit extra special.</h2>
+                    <p>Enjoy a proposed 10% welcome offer on your first order.</p>
+                    <small>*Promotional concept for demonstration. Subject to café approval.</small>
+                </div>
+                <div class="offer-badge">
+                    <span>FIRST ORDER</span>
+                    <strong>10%</strong>
+                    <span>OFF</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- OUR STORY -->
+        <section class="story-section section-padding" id="story">
+            <div class="container story-grid">
+                <div class="story-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=85"
+                        alt="Coffee being freshly prepared"
+                        loading="lazy">
+                    <div class="image-caption">A moment worth slowing down for.</div>
+                </div>
+
+                <div class="story-content">
+                    <p class="eyebrow">MORE THAN JUST COFFEE</p>
+                    <h2>A cosy corner for life's little moments.</h2>
+                    <p>
+                        Some places are made for coffee. Others are made for
+                        conversations, laughter and memories.
+                    </p>
+                    <p>
+                        Whether you're catching up with friends, enjoying a
+                        quiet afternoon or taking a little break, there's
+                        always room for you here.
+                    </p>
+                    <a href="#menu" class="text-link">Discover the menu →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- MENU -->
+        <section class="menu-section section-padding" id="menu">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="eyebrow">MADE TO MAKE YOU SMILE</p>
+                    <h2>A Menu Worth Exploring</h2>
+                    <p>From handcrafted coffee to refreshing drinks and delicious bites.</p>
+                </div>
+
+                <div class="menu-filters">
+                    <button class="filter-btn active" data-filter="all">All Items</button>
+                    <button class="filter-btn" data-filter="hot">Hot Coffee</button>
+                    <button class="filter-btn" data-filter="cold">Cold Coffee</button>
+                    <button class="filter-btn" data-filter="noncoffee">Non-Coffee</button>
+                    <button class="filter-btn" data-filter="food">Food & Desserts</button>
+                </div>
+
+                <div class="menu-grid">
+
+                    <!-- HOT COFFEE -->
+
+                    <article class="menu-card" data-category="hot">
+                        <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=85" alt="Hand brewed pour over coffee" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">HOT COFFEE</span>
+                            <h3>Pour Over</h3>
+                            <p>Handcrafted black coffee with carefully extracted flavours.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Pour Over">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="hot">
+                        <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=700&q=85" alt="Latte macchiato coffee" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">HOT COFFEE</span>
+                            <h3>Latte Macchiato</h3>
+                            <p>Steamed milk layered with a bold shot of espresso.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Latte Macchiato">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="hot">
+                        <img src="images/cafe-bonbon.jpg" alt="Cafe bonbon coffee" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">HOT COFFEE</span>
+                            <h3>Café BomBon</h3>
+                            <p>A sweet combination of espresso and condensed milk.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Cafe BomBon">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="hot">
+                        <img src="images/cafe-melange.jpg" alt="Cafe melange coffee" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">HOT COFFEE</span>
+                            <h3>Café Melange</h3>
+                            <p>A rich coffee blend with chocolate and milk foam.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Cafe Melange">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="hot">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=85" alt="Caramel vanilla coffee" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">HOT COFFEE</span>
+                            <h3>Caranila</h3>
+                            <p>A comforting caramel, vanilla and coffee blend.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Caranila">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="hot">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=700&q=85" alt="Cafe mocha topped with cream" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">HOT COFFEE</span>
+                            <h3>Café Mocha</h3>
+                            <p>Espresso and chocolate topped with creamy milk.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Cafe Mocha">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <!-- COLD COFFEE -->
+
+                    <article class="menu-card" data-category="cold">
+                        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=85" alt="Cold brew coffee" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">COLD COFFEE</span>
+                            <h3>Cold Brew</h3>
+                            <p>Slow-brewed coffee with a smooth, rich finish.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Cold Brew">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="cold">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=700&q=85" alt="Iced filter coffee" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">COLD COFFEE</span>
+                            <h3>Iced Filter Kaapi</h3>
+                            <p>South Indian filter coffee served over chilled milk.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Iced Filter Kaapi">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="cold">
+                        <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?auto=format&fit=crop&w=700&q=85" alt="Iced latte in a glass" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">COLD COFFEE</span>
+                            <h3>Iced Latte</h3>
+                            <p>Double espresso shaken over chilled milk and ice.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Iced Latte">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="cold">
+                        <img src="images/iced-berry-espresso.jpg" alt="Berry espresso drink" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">COLD COFFEE</span>
+                            <h3>Iced Berry Espresso</h3>
+                            <p>Espresso paired with a fruity berry flavour.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Iced Berry Espresso">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="cold">
+                        <img src="images/cinnamon-swirl.jpg" alt="Cinnamon iced coffee" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">COLD COFFEE</span>
+                            <h3>Cinnamon Swirl</h3>
+                            <p>Coffee and sweetened milk with a cinnamon twist.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Cinnamon Swirl">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="cold">
+                        <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=85" alt="Muzcoff banana caramel coffee" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">COLD COFFEE</span>
+                            <h3>Muzcoff</h3>
+                            <p>A playful combination of coffee, banana and caramel.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Muzcoff">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="cold">
+                        <img src="images/vanilla-frothwave.jpg" alt="Vanilla iced coffee" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">COLD COFFEE</span>
+                            <h3>Vanilla Frothwave</h3>
+                            <p>Vanilla-infused iced milk with a coffee finish.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Vanilla Frothwave">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="cold">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=700&q=85" alt="Blue pea iced drink" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">COLD COFFEE</span>
+                            <h3>Blue Pea Bliss</h3>
+                            <p>A distinctive coffee and blue pea combination.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Blue Pea Bliss">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="cold">
+                        <img src="https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=700&q=85" alt="Berry iced coffee" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">COLD COFFEE</span>
+                            <h3>Berry Rush</h3>
+                            <p>Espresso blended with iced milk and berries.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Berry Rush">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="cold">
+                        <img src="images/arctic-biscoff.jpg" alt="Biscoff iced coffee" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">COLD COFFEE</span>
+                            <h3>Arctic Biscoff</h3>
+                            <p>Iced coffee with the flavour of Biscoff biscuits.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Arctic Biscoff">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="cold">
+                        <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=85" alt="Ginger ale cold brew" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">COLD COFFEE</span>
+                            <h3>Ginger Ale Cold Brew</h3>
+                            <p>Cold brew coffee with a refreshing ginger ale twist.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Ginger Ale Cold Brew">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <!-- NON COFFEE -->
+
+                    <article class="menu-card" data-category="noncoffee">
+                        <img src="images/peach-soda.jpg" alt="Peach soda" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">NON-COFFEE</span>
+                            <h3>Peach Soda</h3>
+                            <p>A fruity peach drink with a sparkling finish.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Peach Soda">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="noncoffee">
+                        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=85" alt="Berry butterfly soda" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">NON-COFFEE</span>
+                            <h3>Berry Butterfly Soda</h3>
+                            <p>A colourful sparkling drink with fruity flavours.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Berry Butterfly Soda">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="noncoffee">
+                        <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=85" alt="Thai iced tea" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">NON-COFFEE</span>
+                            <h3>Thai Iced Tea</h3>
+                            <p>Thai tea with condensed milk served over ice.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Thai Iced Tea">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="noncoffee">
+                        <img src="images/hot-chocolate.jpg" alt="Hot chocolate drink" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">NON-COFFEE</span>
+                            <h3>Hot Chocolate</h3>
+                            <p>A comforting chocolate drink with steamed milk.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Hot Chocolate">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="noncoffee">
+                        <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=700&q=85" alt="Cold chocolate drink" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">NON-COFFEE</span>
+                            <h3>Cold Chocolate</h3>
+                            <p>A chilled chocolate drink for chocolate lovers.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Cold Chocolate">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="noncoffee">
+                        <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=85" alt="Mango matcha latte" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">NON-COFFEE</span>
+                            <h3>Mango Matcha Latte</h3>
+                            <p>Mango and matcha layered over chilled milk.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Mango Matcha Latte">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <!-- FOOD -->
+
+                    <article class="menu-card" data-category="food">
+                        <img src="images/korean-cheese-bun.jpg" alt="Korean cheese bun" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">FOOD & BITES</span>
+                            <h3>Korean Cheese Bun</h3>
+                            <p>Soft baked bun with a rich cream cheese filling.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Korean Cheese Bun">Add +</button></div>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-category="food">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85" alt="Cheesecake dessert" loading="lazy">
+                        <div class="menu-info">
+                            <span class="menu-category">FOOD & DESSERTS</span>
+                            <h3>Cheesecake</h3>
+                            <p>A smooth and creamy cheesecake for a sweet finish.</p>
+                            <div class="menu-bottom"><span>Ask for price</span><button class="order-btn" data-item="Cheesecake">Add +</button></div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="menu-disclaimer">
+                    Menu items are based on publicly listed Brews & Beyond offerings.
+                    Photographs are illustrative food images, not confirmed café product photographs.
+                    Please confirm availability and current prices with the café.
+                </p>
+            </div>
+        </section>
+
+        <!-- PRE-ORDER -->
+        <section class="preorder-section section-padding" id="preorder">
+            <div class="container preorder-grid">
+                <div>
+                    <p class="eyebrow">YOUR FAVOURITES, READY WHEN YOU ARE</p>
+                    <h2>Order ahead.<br><em>Enjoy more.</em></h2>
+                    <p>Choose your favourite item and prepare a pre-order request before your visit.</p>
+                    <a href="#menu" class="btn btn-light">Explore Menu</a>
+                </div>
+
+                <form class="booking-form" id="preorderForm">
+                    <h3>Place a Pre-order Request</h3>
+
+                    <label for="orderName">Your Name</label>
+                    <input type="text" id="orderName" placeholder="Enter your name" required>
+
+                    <label for="orderPhone">Phone Number</label>
+                    <input type="tel" id="orderPhone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+
+                    <label for="orderItem">Choose Your Item</label>
+                    <select id="orderItem" required>
+                        <option value="">Select an item</option>
+                        <option>Pour Over</option>
+                        <option>Latte Macchiato</option>
+                        <option>Cafe BomBon</option>
+                        <option>Cafe Melange</option>
+                        <option>Caranila</option>
+                        <option>Cafe Mocha</option>
+                        <option>Cold Brew</option>
+                        <option>Iced Filter Kaapi</option>
+                        <option>Iced Latte</option>
+                        <option>Iced Berry Espresso</option>
+                        <option>Cinnamon Swirl</option>
+                        <option>Muzcoff</option>
+                        <option>Vanilla Frothwave</option>
+                        <option>Blue Pea Bliss</option>
+                        <option>Berry Rush</option>
+                        <option>Arctic Biscoff</option>
+                        <option>Ginger Ale Cold Brew</option>
+                        <option>Peach Soda</option>
+                        <option>Berry Butterfly Soda</option>
+                        <option>Thai Iced Tea</option>
+                        <option>Hot Chocolate</option>
+                        <option>Cold Chocolate</option>
+                        <option>Mango Matcha Latte</option>
+                        <option>Korean Cheese Bun</option>
+                        <option>Cheesecake</option>
+                    </select>
+
+                    <label for="orderQuantity">Quantity</label>
+                    <input type="number" id="orderQuantity" min="1" max="20" value="1" required>
+
+                    <label for="orderDate">Pickup Date</label>
+                    <input type="date" id="orderDate" required>
+
+                    <button type="submit" class="btn btn-primary form-submit">Submit Pre-order Request</button>
+                    <p class="form-note">Demonstration only. Your request is not sent to the café.</p>
+                    <p class="form-message" id="orderMessage" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- REVIEWS -->
+        <section class="reviews-section section-padding" id="reviews">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">KIND WORDS & GOOD VIBES</p>
+                    <h2>A Few Reasons to Smile</h2>
+                    <p>Customer review section for the café experience.</p>
+                </div>
+
+                <div class="review-grid">
+                    <article class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"A lovely place to unwind, enjoy a coffee and catch up with friends."</p>
+                        <h4>Sample Reviewer</h4>
+                        <span>Illustrative review</span>
+                    </article>
+
+                    <article class="review-card featured-review">
+                        <div class="stars">★★★★★</div>
+                        <p>"Loved the cosy atmosphere and the refreshing drink options."</p>
+                        <h4>Sample Reviewer</h4>
+                        <span>Illustrative review</span>
+                    </article>
+
+                    <article class="review-card">
+                        <div class="stars">★★★★★</div>
+                        <p>"A perfect little spot for a relaxed afternoon and a sweet treat."</p>
+                        <h4>Sample Reviewer</h4>
+                        <span>Illustrative review</span>
+                    </article>
+                </div>
+
+                <p class="menu-disclaimer">These are sample website reviews, not verified customer testimonials.</p>
+            </div>
+        </section>
+
+        <!-- RESERVATION -->
+        <section class="reservation-section section-padding" id="reservation">
+            <div class="container reservation-grid">
+                <div class="reservation-text">
+                    <p class="eyebrow">SAVE YOURSELF A SEAT</p>
+                    <h2>Good moments<br>deserve a <em>reservation.</em></h2>
+                    <p>Planning a catch-up, a date or a little celebration? Prepare a table reservation request here.</p>
+
+                    <div class="reservation-detail"><span>01</span><p>Choose your preferred date and time.</p></div>
+                    <div class="reservation-detail"><span>02</span><p>Tell us how many guests are joining.</p></div>
+                    <div class="reservation-detail"><span>03</span><p>Submit your request for confirmation.</p></div>
+                </div>
+
+                <form class="booking-form reservation-form" id="reservationForm">
+                    <h3>Reserve Your Table</h3>
+
+                    <label for="guestName">Full Name</label>
+                    <input type="text" id="guestName" placeholder="Your name" required>
+
+                    <label for="guestPhone">Phone Number</label>
+                    <input type="tel" id="guestPhone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+
+                    <div class="form-row">
+                        <div>
+                            <label for="reservationDate">Date</label>
+                            <input type="date" id="reservationDate" required>
+                        </div>
+                        <div>
+                            <label for="reservationTime">Time</label>
+                            <input type="time" id="reservationTime" required>
+                        </div>
+                    </div>
+
+                    <label for="guestCount">Number of Guests</label>
+                    <select id="guestCount" required>
+                        <option value="">Select guests</option>
+                        <option>1 Guest</option>
+                        <option>2 Guests</option>
+                        <option>3 Guests</option>
+                        <option>4 Guests</option>
+                        <option>5 Guests</option>
+                        <option>6 Guests</option>
+                    </select>
+
+                    <label for="specialRequest">Special Request (Optional)</label>
+                    <textarea id="specialRequest" rows="3" placeholder="Any special requirements?"></textarea>
+
+                    <button type="submit" class="btn btn-primary form-submit">Request Reservation</button>
+                    <p class="form-note">Demonstration only. This does not confirm a real booking.</p>
+                    <p class="form-message" id="reservationMessage" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- VISIT -->
+        <section class="visit-section section-padding" id="visit">
+            <div class="container visit-grid">
+                <div>
+                    <p class="eyebrow">COME SAY HELLO</p>
+                    <h2>Your next coffee break<br>is waiting.</h2>
+                    <p>Visit Brews & Beyond in Nungambakkam and enjoy a little time away from the rush.</p>
+
+                    <div class="visit-info">
+                        <div>
+                            <span>LOCATION</span>
+                            <strong>Nungambakkam, Chennai</strong>
+                        </div>
+                        <div>
+                            <span>ADDRESS</span>
+                            <strong>99/16, Uthamar Mahatma Gandhi Road, Chennai</strong>
+                        </div>
+                        <div>
+                            <span>CONTACT</span>
+                            <strong>+91 77760 00776</strong>
+                        </div>
+                    </div>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=Brews+and+Beyond+Nungambakkam+Chennai" target="_blank" rel="noopener" class="text-link">Find us on Google Maps ↗</a>
+                </div>
+
+                <div class="visit-image">
+                    <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1000&q=85" alt="Cosy café interior" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo footer-logo">Brews <span>&</span> Beyond<span class="logo-dot">.</span></a>
+            <p>Good coffee. Great conversations. Beautiful moments.</p>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#reservation">Reservations</a>
+                <a href="#visit">Visit</a>
+            </div>
+
+            <p class="copyright">© <span id="currentYear"></span> Brews & Beyond. Website concept created for Future Interns Task 3.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
